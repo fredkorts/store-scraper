@@ -1,0 +1,16 @@
+{
+  "name": "store-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.16.1",
+  "scripts": {
+    "dev:api": "pnpm -C apps/api dev",
+    "dev:scheduler": "pnpm -C services/scheduler dev",
+    "migrate:up": "node db/run-migrations.js up",
+    "migrate:down": "node db/run-migrations.js down"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "pg": "^8.16.3"
+  }
+}
